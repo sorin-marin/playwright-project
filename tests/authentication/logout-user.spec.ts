@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { HomePage } from '../../pages/HomePage';
-import { environment } from '../../config/environment';
+import { environment } from '../../config/env';
 
 test('Logout User', async ({ page }) => {
   const homePage = new HomePage(page);

@@ -3,7 +3,7 @@ import { HomePage } from '../../pages/HomePage';
 import { ProductsPage } from '../../pages/ProductsPage';
 import { ProductDetailsPage } from '../../pages/ProductDetailsPage';
 import { CartPage } from '../../pages/CartPage';
-import { environment } from '../../config/environment';
+import { environment } from '../../config/env';
 
 test('Verify Product quantity in Cart', async ({ page }) => {
   const homePage = new HomePage(page);

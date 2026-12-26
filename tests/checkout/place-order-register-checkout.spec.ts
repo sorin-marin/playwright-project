@@ -5,7 +5,7 @@ import { CartPage } from '../../pages/CartPage';
 import { LoginPage } from '../../pages/LoginPage';
 import { AccountPage } from '../../pages/AccountPage';
 import { CheckoutPage } from '../../pages/CheckoutPage';
-import { environment } from '../../config/environment';
+import { environment } from '../../config/env';
 
 test('Place Order: Register while Checkout', async ({ page }) => {
   const homePage = new HomePage(page);
