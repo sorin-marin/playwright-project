@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { HomePage } from '../../pages/HomePage';
 import { CartPage } from '../../pages/CartPage';
-import { environment } from '../../config/env';
+import { environment } from '../../config/environment';
 
 test('Verify Subscription in Homepage', async ({ page }) => {
   const homePage = new HomePage(page);
