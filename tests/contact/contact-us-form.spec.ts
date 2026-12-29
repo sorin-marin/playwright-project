@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { HomePage } from '../../pages/HomePage';
 import { ContactUsPage } from '../../pages/ContactUsPage';
-import { environment } from '../../config/env';
+import { environment } from '../../config/environment';
 
 test('Contact Us Form', async ({ page }) => {
   const homePage = new HomePage(page);

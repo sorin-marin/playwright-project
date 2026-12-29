@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { HomePage } from '../../pages/HomePage';
 import { ProductsPage } from '../../pages/ProductsPage';
 import { CartPage } from '../../pages/CartPage';
-import { environment } from '../../config/env';
+import { environment } from '../../config/environment';
 
 test('Add products in Cart', async ({ page }) => {
   const homePage = new HomePage(page);

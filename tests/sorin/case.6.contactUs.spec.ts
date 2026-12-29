@@ -1,13 +1,14 @@
 import { test, expect, selectors } from '@playwright/test';
-import path from 'path';
+//import path from 'path';
+import * as path from 'node:path';
 
 test('Contact Us Form', async ({ page }) => {
   await page.goto('https://automationexercise.com/');
   await page.getByRole('button', { name: 'Consent' }).click();
   await page.getByRole('link', { name: 'Contact us' }).click();
 
-  const getintouch = page.getByRole('heading', { name: 'Get In Touch' });
-  await expect(getintouch).toBeVisible();
+  const getInTouch = page.getByRole('heading', { name: 'Get In Touch' });
+  await expect(getInTouch).toBeVisible();
 
   selectors.setTestIdAttribute('data-qa');
 
